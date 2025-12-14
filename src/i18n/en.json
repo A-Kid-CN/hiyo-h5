@@ -1,0 +1,105 @@
+{
+  "nav": {
+    "home": "Home",
+    "features": "Features",
+    "download": "Download",
+    "about": "About",
+    "contact": "Contact"
+  },
+  "hero": {
+    "title": "Say Hiyo",
+    "subtitle": "Connect with strangers, spark new friendships",
+    "description": "The hottest chat app in Southeast Asia. Meet amazing people, have exciting conversations, and discover new connections.",
+    "cta": "Download Now",
+    "secondary_cta": "Learn More"
+  },
+  "features": {
+    "title": "Why Choose Hiyo?",
+    "subtitle": "Discover what makes us special",
+    "random_chat": {
+      "title": "Random Matching",
+      "description": "Meet new people from across Southeast Asia instantly with our smart matching algorithm."
+    },
+    "video_call": {
+      "title": "Video & Voice",
+      "description": "Crystal clear video and voice calls to make your conversations more personal and intimate."
+    },
+    "privacy": {
+      "title": "Privacy First",
+      "description": "Your conversations are encrypted and your identity is protected. Chat with confidence."
+    },
+    "translate": {
+      "title": "Real-time Translation",
+      "description": "Break language barriers with instant translation across multiple Southeast Asian languages."
+    }
+  },
+  "stats": {
+    "users": "Active Users",
+    "countries": "Countries",
+    "messages": "Messages Daily",
+    "rating": "App Rating"
+  },
+  "download": {
+    "title": "Get Hiyo Now",
+    "subtitle": "Available on all platforms",
+    "description": "Download Hiyo and start meeting amazing people today. It's free!",
+    "ios": "Download on App Store",
+    "android": "Get it on Google Play",
+    "apk": "Download APK",
+    "scan_qr": "Scan QR code to download"
+  },
+  "about": {
+    "title": "About Hiyo",
+    "subtitle": "Connecting hearts across Southeast Asia",
+    "mission": {
+      "title": "Our Mission",
+      "description": "We believe everyone deserves meaningful connections. Hiyo was created to help people break through social barriers and discover amazing friendships across borders."
+    },
+    "story": {
+      "title": "Our Story",
+      "description": "Founded in 2024, Hiyo started with a simple idea: make it easy for people in Southeast Asia to connect with each other. Today, millions of users trust Hiyo for genuine conversations."
+    },
+    "values": {
+      "title": "Our Values",
+      "safety": "Safety & Trust",
+      "diversity": "Diversity & Inclusion",
+      "innovation": "Continuous Innovation"
+    }
+  },
+  "contact": {
+    "title": "Get in Touch",
+    "subtitle": "We'd love to hear from you",
+    "form": {
+      "name": "Your Name",
+      "email": "Email Address",
+      "subject": "Subject",
+      "message": "Your Message",
+      "submit": "Send Message"
+    },
+    "info": {
+      "email": "Email Us",
+      "support": "Support",
+      "business": "Business Inquiries"
+    }
+  },
+  "privacy": {
+    "title": "Privacy Policy",
+    "updated": "Last updated"
+  },
+  "terms": {
+    "title": "Terms of Service",
+    "updated": "Last updated"
+  },
+  "footer": {
+    "tagline": "Feel the connection",
+    "company": "Company",
+    "legal": "Legal",
+    "connect": "Connect",
+    "copyright": "All rights reserved"
+  },
+  "cta": {
+    "title": "Ready to Say Hiyo?",
+    "description": "Join millions of users who are already making meaningful connections.",
+    "button": "Get Started Free"
+  }
+}

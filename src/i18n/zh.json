@@ -1,0 +1,105 @@
+{
+  "nav": {
+    "home": "首页",
+    "features": "功能",
+    "download": "下载",
+    "about": "关于",
+    "contact": "联系"
+  },
+  "hero": {
+    "title": "说声 Hiyo",
+    "subtitle": "与陌生人邂逅，点燃新友谊",
+    "description": "东南亚最火爆的聊天应用。遇见有趣的人，开启精彩对话，发现全新连接。",
+    "cta": "立即下载",
+    "secondary_cta": "了解更多"
+  },
+  "features": {
+    "title": "为什么选择 Hiyo？",
+    "subtitle": "探索我们的独特之处",
+    "random_chat": {
+      "title": "随机匹配",
+      "description": "智能匹配算法，让你瞬间遇见来自东南亚各地的新朋友。"
+    },
+    "video_call": {
+      "title": "视频语音",
+      "description": "高清视频和语音通话，让你们的交流更加真实亲密。"
+    },
+    "privacy": {
+      "title": "隐私优先",
+      "description": "对话全程加密，身份安全保护。放心畅聊，无忧无虑。"
+    },
+    "translate": {
+      "title": "实时翻译",
+      "description": "打破语言障碍，支持东南亚多种语言即时翻译。"
+    }
+  },
+  "stats": {
+    "users": "活跃用户",
+    "countries": "国家覆盖",
+    "messages": "日均消息",
+    "rating": "应用评分"
+  },
+  "download": {
+    "title": "立即获取 Hiyo",
+    "subtitle": "全平台支持",
+    "description": "下载 Hiyo，今天就开始遇见有趣的人。完全免费！",
+    "ios": "App Store 下载",
+    "android": "Google Play 下载",
+    "apk": "下载 APK",
+    "scan_qr": "扫码下载"
+  },
+  "about": {
+    "title": "关于 Hiyo",
+    "subtitle": "连接东南亚的心灵",
+    "mission": {
+      "title": "我们的使命",
+      "description": "我们相信每个人都值得拥有有意义的连接。Hiyo 的诞生就是为了帮助人们打破社交壁垒，发现跨越国界的美好友谊。"
+    },
+    "story": {
+      "title": "我们的故事",
+      "description": "Hiyo 成立于 2024 年，源于一个简单的想法：让东南亚的人们更容易彼此连接。如今，数百万用户信赖 Hiyo，在这里进行真诚的交流。"
+    },
+    "values": {
+      "title": "我们的价值观",
+      "safety": "安全与信任",
+      "diversity": "多元与包容",
+      "innovation": "持续创新"
+    }
+  },
+  "contact": {
+    "title": "联系我们",
+    "subtitle": "期待您的来信",
+    "form": {
+      "name": "您的姓名",
+      "email": "电子邮箱",
+      "subject": "主题",
+      "message": "您的留言",
+      "submit": "发送消息"
+    },
+    "info": {
+      "email": "邮件联系",
+      "support": "客户支持",
+      "business": "商务合作"
+    }
+  },
+  "privacy": {
+    "title": "隐私政策",
+    "updated": "最后更新"
+  },
+  "terms": {
+    "title": "服务条款",
+    "updated": "最后更新"
+  },
+  "footer": {
+    "tagline": "感受心动连接",
+    "company": "公司",
+    "legal": "法律",
+    "connect": "关注我们",
+    "copyright": "版权所有"
+  },
+  "cta": {
+    "title": "准备好说 Hiyo 了吗？",
+    "description": "加入数百万用户，一起建立有意义的连接。",
+    "button": "免费开始"
+  }
+}
