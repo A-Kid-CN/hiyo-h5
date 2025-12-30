@@ -1,10 +1,76 @@
 {
   "nav": {
     "home": "首页",
+    "users": "发现",
+    "premium": "精品",
     "features": "功能",
     "download": "下载",
     "about": "关于",
-    "contact": "联系"
+    "contact": "联系",
+    "login": "登录",
+    "register": "注册",
+    "logout": "退出登录"
+  },
+  "auth": {
+    "email": "邮箱",
+    "emailPlaceholder": "请输入邮箱地址",
+    "password": "密码",
+    "passwordPlaceholder": "请输入密码",
+    "username": "用户名",
+    "usernamePlaceholder": "请输入用户名",
+    "confirmPassword": "确认密码",
+    "confirmPasswordPlaceholder": "请再次输入密码",
+    "newPassword": "新密码",
+    "newPasswordPlaceholder": "请输入新密码",
+    "verificationCode": "验证码",
+    "codePlaceholder": "请输入6位验证码",
+    "sendCode": "发送验证码",
+    "resendCode": "重新发送",
+    "or": "或者",
+    "login": {
+      "title": "欢迎回来",
+      "subtitle": "登录您的账号",
+      "rememberMe": "记住我",
+      "forgotPassword": "忘记密码？",
+      "submit": "登录",
+      "submitting": "登录中...",
+      "noAccount": "还没有账号？",
+      "registerNow": "立即注册",
+      "error": "登录失败"
+    },
+    "register": {
+      "title": "创建账号",
+      "subtitle": "加入我们，开始连接",
+      "submit": "创建账号",
+      "submitting": "创建中...",
+      "hasAccount": "已有账号？",
+      "loginNow": "立即登录",
+      "emailRequired": "请输入邮箱地址",
+      "codeSent": "验证码已发送！",
+      "sendCodeError": "发送验证码失败",
+      "passwordMismatch": "两次输入的密码不一致",
+      "passwordRequirement": "密码至少8位，需包含大小写字母和数字",
+      "passwordHint": "至少8位，包含大小写字母和数字",
+      "passwordWeak": "弱",
+      "passwordMedium": "中",
+      "passwordGood": "良好",
+      "passwordStrong": "强",
+      "error": "注册失败"
+    },
+    "forgot": {
+      "title": "重置密码",
+      "subtitle": "输入邮箱以接收重置验证码",
+      "subtitle2": "输入验证码和新密码",
+      "sendCode": "发送重置验证码",
+      "sending": "发送中...",
+      "codeSent": "重置验证码已发送！请查收邮件。",
+      "sendCodeError": "发送重置验证码失败",
+      "reset": "重置密码",
+      "resetting": "重置中...",
+      "success": "密码重置成功！正在跳转到登录页...",
+      "error": "重置密码失败",
+      "backToLogin": "返回登录"
+    }
   },
   "hero": {
     "title": "说声 Hiyo",
@@ -48,7 +114,7 @@
     "apk": "下载 APK",
     "scan_qr": "扫码下载"
   },
-  "about": {
+  "feed": { "title": "动态广场", "loadMore": "加载更多", "noMore": "没有更多了", "empty": "暂无动态" }, "about": {
     "title": "关于 Hiyo",
     "subtitle": "连接东南亚的心灵",
     "mission": {
@@ -101,5 +167,44 @@
     "title": "准备好说 Hiyo 了吗？",
     "description": "加入数百万用户，一起建立有意义的连接。",
     "button": "免费开始"
+  },
+  "users": {
+    "title": "发现用户",
+    "subtitle": "遇见有趣的人，开启新的连接",
+    "filter": {
+      "all": "全部",
+      "male": "男生",
+      "female": "女生"
+    },
+    "sex": {
+      "unknown": "未知",
+      "male": "男",
+      "female": "女"
+    },
+    "no_signature": "这个人很懒，还没有签名",
+    "no_more": "没有更多了",
+    "empty": "暂无用户",
+    "photos": "照片墙",
+    "voice_intro": "语音介绍",
+    "add_friend": "加好友",
+    "send_message": "发消息",
+    "age_unit": "岁",
+    "fans": "粉丝",
+    "following": "关注",
+    "charm": "魅力",
+    "look_me": "看过我",
+    "level": "等级",
+    "interest": "兴趣爱好",
+    "trait": "个性特点",
+    "demand": "期望",
+    "reject": "拒绝",
+    "circle_info": "圈子信息",
+    "join_duration": "加入时长"
+  },
+  "premium": {
+    "title": "精品用户",
+    "subtitle": "有语音或照片的优质用户",
+    "badge": "精品",
+    "empty": "暂无精品用户"
   }
 }

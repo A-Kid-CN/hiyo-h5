@@ -7,6 +7,39 @@ const routes = [
     component: () => import('@/views/Home.vue')
   },
   {
+    path: '/login',
+    name: 'Login',
+    component: () => import('@/views/Login.vue'),
+    meta: { guest: true }
+  },
+  {
+    path: '/register',
+    name: 'Register',
+    component: () => import('@/views/Register.vue'),
+    meta: { guest: true }
+  },
+  {
+    path: '/forgot-password',
+    name: 'ForgotPassword',
+    component: () => import('@/views/ForgotPassword.vue'),
+    meta: { guest: true }
+  },
+  {
+    path: '/feed',
+    name: 'Feed',
+    component: () => import('@/views/Feed.vue')
+  },
+  {
+    path: '/users',
+    name: 'Users',
+    component: () => import('@/views/Users.vue')
+  },
+  {
+    path: '/premium',
+    name: 'Premium',
+    component: () => import('@/views/PremiumUsers.vue')
+  },
+  {
     path: '/features',
     name: 'Features',
     component: () => import('@/views/Features.vue')

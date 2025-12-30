@@ -1,10 +1,76 @@
 {
   "nav": {
     "home": "Home",
+    "users": "Discover",
+    "premium": "Premium",
     "features": "Features",
     "download": "Download",
     "about": "About",
-    "contact": "Contact"
+    "contact": "Contact",
+    "login": "Login",
+    "register": "Register",
+    "logout": "Logout"
+  },
+  "auth": {
+    "email": "Email",
+    "emailPlaceholder": "Enter your email",
+    "password": "Password",
+    "passwordPlaceholder": "Enter your password",
+    "username": "Username",
+    "usernamePlaceholder": "Enter your username",
+    "confirmPassword": "Confirm Password",
+    "confirmPasswordPlaceholder": "Confirm your password",
+    "newPassword": "New Password",
+    "newPasswordPlaceholder": "Enter new password",
+    "verificationCode": "Verification Code",
+    "codePlaceholder": "Enter 6-digit code",
+    "sendCode": "Send Code",
+    "resendCode": "Resend",
+    "or": "OR",
+    "login": {
+      "title": "Welcome Back",
+      "subtitle": "Sign in to your account",
+      "rememberMe": "Remember me",
+      "forgotPassword": "Forgot password?",
+      "submit": "Sign In",
+      "submitting": "Signing in...",
+      "noAccount": "Don't have an account?",
+      "registerNow": "Register now",
+      "error": "Login failed"
+    },
+    "register": {
+      "title": "Create Account",
+      "subtitle": "Join us and start connecting",
+      "submit": "Create Account",
+      "submitting": "Creating...",
+      "hasAccount": "Already have an account?",
+      "loginNow": "Sign in now",
+      "emailRequired": "Please enter your email",
+      "codeSent": "Verification code sent!",
+      "sendCodeError": "Failed to send code",
+      "passwordMismatch": "Passwords do not match",
+      "passwordRequirement": "Password must be at least 8 characters with uppercase, lowercase and numbers",
+      "passwordHint": "At least 8 characters, including uppercase, lowercase and numbers",
+      "passwordWeak": "Weak",
+      "passwordMedium": "Medium",
+      "passwordGood": "Good",
+      "passwordStrong": "Strong",
+      "error": "Registration failed"
+    },
+    "forgot": {
+      "title": "Reset Password",
+      "subtitle": "Enter your email to receive a reset code",
+      "subtitle2": "Enter the code and your new password",
+      "sendCode": "Send Reset Code",
+      "sending": "Sending...",
+      "codeSent": "Reset code sent! Check your email.",
+      "sendCodeError": "Failed to send reset code",
+      "reset": "Reset Password",
+      "resetting": "Resetting...",
+      "success": "Password reset successful! Redirecting to login...",
+      "error": "Failed to reset password",
+      "backToLogin": "Back to login"
+    }
   },
   "hero": {
     "title": "Say Hiyo",
@@ -48,7 +114,7 @@
     "apk": "Download APK",
     "scan_qr": "Scan QR code to download"
   },
-  "about": {
+  "feed": { "title": "Dynamic Feed", "loadMore": "Load More", "noMore": "No more posts", "empty": "No posts yet" }, "about": {
     "title": "About Hiyo",
     "subtitle": "Connecting hearts across Southeast Asia",
     "mission": {
@@ -101,5 +167,44 @@
     "title": "Ready to Say Hiyo?",
     "description": "Join millions of users who are already making meaningful connections.",
     "button": "Get Started Free"
+  },
+  "users": {
+    "title": "Discover People",
+    "subtitle": "Find amazing people and make new connections",
+    "filter": {
+      "all": "All",
+      "male": "Male",
+      "female": "Female"
+    },
+    "sex": {
+      "unknown": "Unknown",
+      "male": "Male",
+      "female": "Female"
+    },
+    "no_signature": "No signature yet",
+    "no_more": "No more users",
+    "empty": "No users found",
+    "photos": "Photo Gallery",
+    "voice_intro": "Voice Introduction",
+    "add_friend": "Add Friend",
+    "send_message": "Message",
+    "age_unit": "",
+    "fans": "Fans",
+    "following": "Following",
+    "charm": "Charm",
+    "look_me": "Views",
+    "level": "Level",
+    "interest": "Interests",
+    "trait": "Traits",
+    "demand": "Looking for",
+    "reject": "Not interested in",
+    "circle_info": "Circle Info",
+    "join_duration": "Joined"
+  },
+  "premium": {
+    "title": "Premium Users",
+    "subtitle": "Quality users with voice or photos",
+    "badge": "Premium",
+    "empty": "No premium users yet"
   }
 }
