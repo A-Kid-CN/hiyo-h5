@@ -27,7 +27,7 @@ async function request(url, options = {}) {
 }
 
 export const authApi = {
-  // 发送注册验证码
+  // 发送验证码
   sendCode(email) {
     return request('/api/send_code', {
       method: 'POST',
